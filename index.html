@@ -1,63 +1,292 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Your Name | Portfolio</title>
+    <meta name="description" content="Software Developer Portfolio">
+    <title>Your Name | Software Developer</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
-        <h1>Your Name</h1>
-        <p>Computer Science Student | Aspiring Software Developer</p>
-        <nav>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
-        </nav>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Your Name<span>.</span></a>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#experience">Experience</a>
+                <a href="#projects">Projects</a>
+                <a href="#education">Education</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="hero" id="about">
+        <div class="hero-content">
+            <p class="eyebrow">SOFTWARE DEVELOPER</p>
+            <h1>Hi, I'm <span>Your Name.</span></h1>
+            <p class="hero-description">
+                Computer Science student at Seneca Polytechnic
+                with professional software development experience
+                at the Government of Ontario.
+                Interested in backend development, full-stack
+                engineering, and machine learning.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn primary">View Projects</a>
+                <a href="resume.pdf" class="btn secondary" target="_blank">
+                    Download Resume
+                </a>
+            </div>
+
+            <div class="social-links">
+                <a href="https://github.com/yourusername" target="_blank">GitHub ↗</a>
+                <a href="https://linkedin.com/in/yourusername" target="_blank">LinkedIn ↗</a>
+                <a href="mailto:your.email@example.com">Email ↗</a>
+            </div>
+        </div>
     </header>
 
-    <section id="about">
-        <h2>About Me</h2>
-        <p>
-            I am a Computer Science student interested in
-            software development, machine learning, and
-            problem solving.
-        </p>
-    </section>
+    <main>
 
-    <section id="skills">
-        <h2>Technical Skills</h2>
-        <p>Python, Java, C, SQL, HTML, CSS, Git, TensorFlow</p>
-    </section>
+        <!-- Experience -->
+        <section id="experience">
+            <div class="section-heading">
+                <p class="eyebrow">MY BACKGROUND</p>
+                <h2>Experience</h2>
+            </div>
 
-    <section id="projects">
-        <h2>Projects</h2>
+            <div class="experience-card">
+                <div class="card-top">
+                    <div>
+                        <h3>Software Developer Co-op</h3>
+                        <p class="organization">Government of Ontario · Ontario Public Services</p>
+                    </div>
+                    <span class="date">Sept. 2024 – Apr. 2025</span>
+                </div>
 
-        <div class="project">
-            <h3>Image Classification with Neural Networks</h3>
+                <ul>
+                    <li>
+                        Contributed to migrating a legacy .NET API
+                        to a modern RESTful service using Spring Boot.
+                    </li>
+                    <li>
+                        Developed and maintained backend services
+                        and Angular UI features, resolving bugs and
+                        improving application functionality.
+                    </li>
+                    <li>
+                        Collaborated with business stakeholders and
+                        cross-functional teams to clarify requirements
+                        and deliver features aligned with business needs.
+                    </li>
+                    <li>
+                        Investigated software issues, validated changes,
+                        and maintained application quality.
+                    </li>
+                </ul>
+
+                <div class="tags">
+                    <span>Java</span>
+                    <span>Spring Boot</span>
+                    <span>.NET</span>
+                    <span>Angular</span>
+                    <span>REST API</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects">
+            <div class="section-heading">
+                <p class="eyebrow">WHAT I'VE BUILT</p>
+                <h2>Projects</h2>
+            </div>
+
+            <div class="project-grid">
+
+                <article class="project-card">
+                    <div class="project-number">01 / MACHINE LEARNING</div>
+                    <h3>Image Classification with Neural Networks</h3>
+                    <p>
+                        Developed and compared shallow dense, deep dense,
+                        and CNN architectures to classify 28×28 grayscale
+                        images into 10 categories.
+                    </p>
+                    <p>
+                        Achieved <strong>88.41% test accuracy</strong>
+                        using CNN with only 13,530 trainable parameters.
+                    </p>
+                    <div class="tags">
+                        <span>Python</span>
+                        <span>TensorFlow</span>
+                        <span>Keras</span>
+                        <span>CNN</span>
+                    </div>
+                    <a class="project-link"
+                       href="YOUR_PROJECT_GITHUB_LINK"
+                       target="_blank">
+                        View on GitHub ↗
+                    </a>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-number">02 / C++</div>
+                    <h3>Patient Intake Application</h3>
+                    <p>
+                        Implemented a patient intake paging application
+                        in C++ that dynamically manages multiple patient
+                        types in a shared queue with separate wait times.
+                    </p>
+                    <div class="tags">
+                        <span>C++</span>
+                        <span>OOP</span>
+                        <span>Dynamic Memory</span>
+                    </div>
+                    <a class="project-link"
+                       href="YOUR_PROJECT_GITHUB_LINK"
+                       target="_blank">
+                        View on GitHub ↗
+                    </a>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-number">03 / WEB DEVELOPMENT</div>
+                    <h3>Music Collection Web App</h3>
+                    <p>
+                        Developed a web application displaying a music
+                        collection in dynamically generated card layouts
+                        from JSON data, with validated HTTP POST forms.
+                    </p>
+                    <div class="tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                        <span>JSON</span>
+                    </div>
+                    <a class="project-link"
+                       href="YOUR_PROJECT_GITHUB_LINK"
+                       target="_blank">
+                        View on GitHub ↗
+                    </a>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Technical Skills -->
+        <section id="skills">
+            <div class="section-heading">
+                <p class="eyebrow">MY TOOLKIT</p>
+                <h2>Technical Skills</h2>
+            </div>
+
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>Programming Languages</h3>
+                    <p>Python, Java, C, C++</p>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Web Development</h3>
+                    <p>React, Angular, JavaScript, HTML, CSS</p>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Database Management</h3>
+                    <p>Oracle SQL Developer, SQL Server Management Studio</p>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Tools & Software</h3>
+                    <p>Git, Jira, Visual Studio, VS Code, Xcode, Figma</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education -->
+        <section id="education">
+            <div class="section-heading">
+                <p class="eyebrow">ACADEMIC BACKGROUND</p>
+                <h2>Education</h2>
+            </div>
+
+            <div class="education-card">
+                <div class="card-top">
+                    <div>
+                        <h3>Bachelor of Computer Science</h3>
+                        <p class="organization">Seneca Polytechnic</p>
+                    </div>
+                    <span class="gpa">GPA: 4.0 / 4.0</span>
+                </div>
+            </div>
+
+            <div class="education-card">
+                <div class="card-top">
+                    <div>
+                        <h3>Computer Programming</h3>
+                        <p class="organization">
+                            Ontario College Diploma · Seneca Polytechnic
+                        </p>
+                    </div>
+                    <span class="gpa">GPA: 4.0 / 4.0</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications -->
+        <section id="certifications">
+            <div class="section-heading">
+                <p class="eyebrow">CONTINUOUS LEARNING</p>
+                <h2>Certifications</h2>
+            </div>
+
+            <div class="certificate-card">
+                <h3>Machine Learning Specialization</h3>
+                <p class="organization">DeepLearning.AI & Stanford Online</p>
+                <p>
+                    Supervised Machine Learning, Advanced Learning
+                    Algorithms, Unsupervised Learning, Recommenders
+                    and Reinforcement Learning.
+                </p>
+            </div>
+
+            <div class="certificate-card">
+                <h3>Google UX Design Professional Certificate</h3>
+                <p class="organization">Google</p>
+                <p>
+                    Wireframing, prototyping, and UI design using Figma.
+                </p>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="contact-section">
+            <div class="section-heading">
+                <p class="eyebrow">GET IN TOUCH</p>
+                <h2>Let's Connect.</h2>
+            </div>
+
             <p>
-                Developed and compared shallow dense, deep dense,
-                and CNN architectures for image classification.
-                Achieved 88.41% test accuracy using CNN.
+                I'm always open to discussing software development,
+                interesting projects, and new opportunities.
             </p>
-            <a href="YOUR_PROJECT_GITHUB_LINK">View on GitHub</a>
-        </div>
-    </section>
 
-    <section id="contact">
-        <h2>Contact</h2>
-        <p>Email: your.email@example.com</p>
-        <p>
-            <a href="YOUR_LINKEDIN_LINK">LinkedIn</a> |
-            <a href="YOUR_GITHUB_LINK">GitHub</a>
-        </p>
-    </section>
+            <a href="mailto:your.email@example.com" class="btn primary">
+                Contact Me ↗
+            </a>
+        </section>
+
+    </main>
 
     <footer>
-        <p>© 2026 Your Name</p>
+        <p>© 2026 Your Name. Built with HTML & CSS.</p>
+        <a href="#about">Back to top ↑</a>
     </footer>
 
 </body>
